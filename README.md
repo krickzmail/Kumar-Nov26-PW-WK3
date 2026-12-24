@@ -3,3 +3,6 @@
 
 ## **telerikcontactus.spec.ts**
 This file contains a Playwright practice script to handle dropdown selections on the Telerik Contact page. Used selectOption() to select General Inquiries and DevCraft and assertions to verify the selected values.
+
+## **textboxes_Assertions.spec.ts**
+This file contains a Playwright practice script to validate enabled, disabled, and editable textboxes on the LeafGround Input page. Used hard and soft assertions to verify textbox states and fill() to clear and enter values.
