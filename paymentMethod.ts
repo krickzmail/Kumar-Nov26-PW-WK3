@@ -1,11 +1,11 @@
 type paymentMethod = 'UPI' | 'CreditCard' | 'Paypal'
 const genericMessage = 'Payment method selected'
-function makePayment(paymenttype: paymentMethod) {
-    if (paymenttype === 'UPI') {
+function makePayment(paymentType: paymentMethod) {
+    if (paymentType === 'UPI') {
         console.log(`UPI ${genericMessage}`)
-    } else if (paymenttype === 'CreditCard') {
+    } else if (paymentType === 'CreditCard') {
         console.log(`CreditCard ${genericMessage}`)
-    } else if (paymenttype === 'Paypal') {
+    } else if (paymentType === 'Paypal') {
         console.log(`Paypal ${genericMessage}`)
     } else {
         console.log(`Invalid ${genericMessage}`)
@@ -13,3 +13,6 @@ function makePayment(paymenttype: paymentMethod) {
 
 }
 makePayment('UPI')
+makePayment('CreditCard')
+makePayment('Paypal')
+makePayment('Test')
