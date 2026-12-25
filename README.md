@@ -9,3 +9,6 @@ This file contains a Playwright practice script to validate enabled, disabled, a
 
 ## **paymentMethod.ts**
 Used TypeScript union types to restrict payment methods and display messages based on the selected payment method.
+
+## **factorial_return.ts**
+Practiced factorial calculation using loops, functions, and try-catch to handle invalid inputs.
