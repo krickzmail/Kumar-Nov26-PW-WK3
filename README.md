@@ -6,3 +6,6 @@ This file contains a Playwright practice script to handle dropdown selections on
 
 ## **textboxes_Assertions.spec.ts**
 This file contains a Playwright practice script to validate enabled, disabled, and editable textboxes on the LeafGround Input page. Used hard and soft assertions to verify textbox states and fill() to clear and enter values.
+
+## **paymentMethod.ts**
+Used TypeScript union types to restrict payment methods and display messages based on the selected payment method.
