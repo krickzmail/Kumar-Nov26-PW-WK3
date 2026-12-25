@@ -25,5 +25,6 @@ await expect.soft(srclocator).toBeDisabled()
 //Part 5: Fill Data
 await unamelocator.fill('')
 await unamelocator.fill('Playwright Learning')
+await expect(unamelocator).toHaveValue('Playwright Learning')
    
 })
